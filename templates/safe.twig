@@ -1,0 +1,3 @@
+{# Same attribute, but escaped for the *attribute* context explicitly,
+   using the html_attr strategy via the explicit filter argument. #}
+<input type="text" value="{{ name|e('html_attr') }}">
